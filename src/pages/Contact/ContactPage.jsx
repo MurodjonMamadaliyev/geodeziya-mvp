@@ -31,7 +31,7 @@ export default function ContactPage() {
       setStatusType("");
     }
   }
-
+  
   async function handleSubmit(event) {
     event.preventDefault();
     setSending(true);
@@ -39,7 +39,7 @@ export default function ContactPage() {
     setStatusType("");
 
     try {
-      const response = await fetch("/api/contact", {
+    const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),
