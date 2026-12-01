@@ -62,6 +62,13 @@ Mening qarorlarim (egasi o'zgartirishi mumkin):
 10. **Tekshiruv:** `npm run build` xatosiz; 360, 390, 768, 1024, 1280, 1536px kengliklarda skrinshot bilan har sahifa (uchala til, ayniqsa RU) ko'zdan kechiriladi; gorizontal skroll yo'qligi avtomatik tekshiriladi. Agar brauzer o'rnatib bo'lmasa, qo'lda tekshirish uchun deploy preview beriladi va shu aytiladi.
 11. **Joylash:** branch push qilinsa Vercel preview yaratadi; production'ga faqat egasi tasdiqlagandan keyin (merge) o'tadi.
 
+## Quruvchi tekshiruvidan keyin qo'shilgan qarorlar (mening qarorlarim)
+12. **Xarita sahifasi:** to'liq ekranli xarita saqlanadi, umumiy Footer bu sahifada ko'rsatilmaydi (xarita ekranning pastigacha). Xarita plitkalari (basemap) mavjud tanlov bo'yicha qoladi (foydalanuvchi o'zi almashtiradi), lekin xarita ustidagi panel, tugmalar, qidiruv, Leaflet popup va zoom boshqaruvi yangi dizaynga (qorong'i, o'qiladigan shrift) moslashtiriladi. Mobilda panel pastdan chiqadigan varaq (bottom sheet) yoki yig'iladigan panel bo'ladi, xaritani to'sib qo'ymaydi.
+13. **Logo belgisi:** yangi rasm fayli kerak emas: SVG belgi (crosshair + "G") komponent ichida chiziladi. Keng ekranda belgi yoniga mavjud `brand` tarjimasi (til bo'yicha) yoziladi, tor ekranda faqat belgi. Yangi i18n kaliti kerak emas.
+14. **Sarlavha/tavsif:** `index.html` da o'zbekcha (asosiy til) sarlavha va tavsif turadi; til almashganda `document.title` va `<html lang>` JS orqali yangilanadi.
+15. **Git:** ish `/home/claude/geodeziya-mvp` repo'sida, `redesign-geodeziya` branch'i `update-geografiya` (d704908) dan ochilgan va hujjat commit qilingan. Push (Vercel preview) faqat egasi so'raganda yoki rozi bo'lganda qilinadi; production'ga merge'ni ega o'zi qiladi.
+16. **Tekshirish vositasi:** Playwright + Chromium o'rnatishga urinib ko'riladi (npm devDependency emas, `/tmp` ichida, repo'ga qo'shilmaydi). O'rnatilmasa, `npm run build` + CSS tekshiruvi qilinadi va egasiga preview havolasi beriladi, buni aniq aytiladi.
+
 ## Quruvchiga qoldirilgan
 - Aniq piksel o'lchamlari, oraliqlar, animatsiya vaqtlari, kontur naqshining aniq ko'rinishi.
 - Komponent nomlari va fayl joylashuvi (yuqoridagi tuzilma doirasida).
