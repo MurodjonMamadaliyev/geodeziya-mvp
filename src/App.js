@@ -1,6 +1,7 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import "./index.css";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import Header from "./components/Header";
 
@@ -25,6 +26,7 @@ function App() {
         <Route path="/projects" element={<ProjectsPage />} />
         <Route path="/contact" element={<ContactPage />} />
       </Routes>
+      <SpeedInsights />
     </Router>
   );
 }
